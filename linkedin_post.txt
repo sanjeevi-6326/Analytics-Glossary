@@ -1,0 +1,9 @@
+Task done: Analytics Glossary 📊
+
+As part of my Data Analytics learning path, I put together 25 business metrics with their definitions and formulas, from AOV and CAC to Churn Rate and ROAS.
+
+My biggest takeaway: a number means little until you know the business question behind it.
+
+GitHub: [your repo link]
+
+#DataAnalytics #LearningInPublic #BTech #AIandDS
